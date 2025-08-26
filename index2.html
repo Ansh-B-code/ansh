@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>College Website</title>
+  <body>
+    <img src="download.png">
+  </body>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #004080;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav {
+      background-color: #003366;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background-color: #002244;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 20px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #004080;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+    .course-list, .faculty-list {
+      list-style: none;
+      padding: 0;
+    }
+    .course-list li, .faculty-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+    }
+    .contact-form label {
+      margin-top: 10px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    .contact-form input, .contact-form textarea {
+      padding: 8px;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      resize: vertical;
+    }
+    .contact-form button {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #004080;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .contact-form button:hover {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NMAM Institute of Technology</h1>
+  <p>Empowering Future Innovators</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#courses">Courses</a>
+  <a href="#faculty">Faculty</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+  <section id="home">
+    <h2>NMAM Institute of Technology</h2>
+    <p>NMAM Institute of Technology is dedicated to providing quality education and fostering innovation in the fields of science and technology. Join us to build a bright future.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Established in 1980, NMAM Institute of Technology has been a leader in technical education, offering various undergraduate and postgraduate programs with experienced faculty and modern infrastructure.</p>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <ul class="course-list">
+      <li>Bachelor of Computer Science</li>
+      <li>Bachelor of Mechanical Engineering</li>
+      <li>Bachelor of Electrical Engineering</li>
+      <li>Master of Data Science</li>
+      <li>Master of Business Administration</li>
+    </ul>
+  </section>
+
+  <section id="faculty">
+    <h2>Faculty Members</h2>
+    <ul class="faculty-list">
+      <li>Dr. Jyothi shetty - Head of Computer Science</li>
+      <li>Prof. Nitin shetty- Mechanical Engineering</li>
+      <li>Dr. Anish patra - Electrical Engineering</li>
+      <li>Prof. sarvesh Cr- Data Science</li>
+      <li>Dr. swaha singh- Business Administration</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form" action="#" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+</div>
+
+<footer>
+  <p>&copy; 2025 NMAM Institute of Technology. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
